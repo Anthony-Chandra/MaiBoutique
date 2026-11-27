@@ -1,2 +1,6 @@
 *
 !.gitignore
+!ItemsImage/
+!ItemsImage/*
+!WebAssets/
+!WebAssets/*
